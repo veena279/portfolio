@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education | Veena R</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      background: url('images/education-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Animated gradient overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(47,47,47,0.7), rgba(135,206,235,0.4), rgba(47,47,47,0.7));
+      background-size: 600% 600%;
+      animation: gradientShift 10s ease infinite;
+      z-index: -1;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav ul li a {
+      color: #87ceeb;
+    }
+
+    nav ul li a.active, nav ul li a:hover {
+      background: #87ceeb;
+      color: #2f2f2f;
+    }
+
+    section {
+      width: 90%;
+      margin: 40px auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      color: #87ceeb;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .timeline {
+      position: relative;
+      margin: 0 auto;
+      padding: 10px 0;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 4px;
+      background-color: #87ceeb;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -2px;
+    }
+
+    .timeline-item {
+      padding: 20px 30px;
+      position: relative;
+      width: 50%;
+      background: rgba(47, 47, 47, 0.8);
+      border-radius: 10px;
+      box-shadow: 0 0 10px #87ceeb;
+      margin-bottom: 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .timeline-item:hover,
+    .timeline-item:active {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #87ceeb;
+      z-index: 10;
+    }
+
+    .timeline-item.left {
+      left: 0;
+    }
+
+    .timeline-item.right {
+      left: 50%;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background-color: #87ceeb;
+      border-radius: 50%;
+      top: 20px;
+      right: -10px;
+      z-index: 1;
+    }
+
+    .timeline-item.right::before {
+      left: -10px;
+    }
+
+    .timeline-item h3 {
+      margin: 0;
+      color: #87ceeb;
+      font-weight: bold;
+    }
+
+    .timeline-item p {
+      margin: 5px 0;
+      color: #fff;
+    }
+
+    @media screen and (max-width: 768px) {
+      .timeline-item {
+        width: 90%;
+        left: 5% !important;
+      }
+
+      .timeline-item::before {
+        left: -10px !important;
+      }
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #87ceeb;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>Educational Qualifications</h2>
+    <div class="timeline">
+      <div class="timeline-item left">
+        <h3>B.E (Electronics & Communication Engineering)</h3>
+        <p><b>Institution:</b> Chettinad College Of Engineering and Technology, Karur</p>
+        <p><b>Year:</b> Pursuing</p>
+        <p><b>CGPA:</b> 8.14</p>
+      </div>
+
+      <div class="timeline-item right">
+        <h3>HSC (Class XII)</h3>
+        <p><b>School:</b> Govt. Model Higher Secondary School, Kelamangalam</p>
+        <p><b>Year:</b> 2022</p>
+        <p><b>Percentage:</b> 79.8%</p>
+      </div>
+
+      <div class="timeline-item left">
+        <h3>SSLC (Class X)</h3>
+        <p><b>School:</b> Govt. Model Higher Secondary School, Kelamangalam</p>
+        <p><b>Year:</b> 2020</p>
+        <p><b>Percentage:</b> 81%</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Veena R</p>
+  </footer>
+</body>
+</html>

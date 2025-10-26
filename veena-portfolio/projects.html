@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Veena R</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      background: url('images/projects-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Animated gradient overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(47,47,47,0.7), rgba(135,206,235,0.3), rgba(47,47,47,0.7));
+      background-size: 600% 600%;
+      animation: gradientShift 12s ease infinite;
+      z-index: -1;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 10px 0;
+      margin: 0;
+      background: rgba(0,0,0,0.6);
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #87ceeb;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #87ceeb;
+      color: #2f2f2f;
+    }
+
+    section {
+      width: 90%;
+      margin: 40px auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      color: #87ceeb;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .projects-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .project-card {
+      background: rgba(47,47,47,0.85);
+      border-radius: 15px;
+      width: 300px;
+      padding: 20px;
+      box-shadow: 0 0 10px #87ceeb;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .project-card:hover {
+      transform: scale(1.05) translateY(-5px);
+      box-shadow: 0 0 20px #87ceeb;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      margin: 10px 0 10px 0;
+      color: #87ceeb;
+    }
+
+    .project-card p {
+      color: #ddd;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #87ceeb;
+      margin-top: 30px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .projects-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a class="active" href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Projects Section -->
+  <section>
+    <h2>Projects</h2>
+    <div class="projects-container">
+
+      <div class="project-card">
+        <img src="images/dual-rom.jpg" alt="Dual-Address ROM">
+        <h3>Dual-Address ROM for High Speed Memory Access</h3>
+        <p>Designed and simulated the module using Verilog and verified performance improvements through testbench validation; enhancing memory throughput and efficiency; supporting parallel data access in pipelined digital systems.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="images/mips-processor.jpg" alt="32-bit Pipelined MIPS">
+        <h3>32-bit 5-stage Pipelined MIPS Processor</h3>
+        <p>Developed a 32-bit, 5-stage pipelined MIPS processor in Verilog, optimizing instruction throughput and reducing latency. Applied data forwarding and stall-handling strategies to effectively mitigate pipeline hazards.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="images/fifo-clock-gating.jpg" alt="Dual Memory FIFO">
+        <h3>Power-Efficient Dual Memory FIFO with Clock Gating</h3>
+        <p>Implemented a dual memory FIFO with clock gating to achieve high-speed parallel data access. Utilized dual memory banks and clock gating techniques to reduce dynamic power consumption and enhance throughput.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="images/arduino-gas-sentinel.jpg" alt="Arduino Gas Sentinel">
+        <h3>Arduino Gas Sentinel - LPG Safety System</h3>
+        <p>Built a low-cost automated LPG detection and alert system to enhance household safety, providing real-time notifications during leakage.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Veena R</p>
+  </footer>
+
+</body>
+</html>

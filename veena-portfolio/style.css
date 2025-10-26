@@ -1,0 +1,129 @@
+/* General Body Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: white;
+  background: linear-gradient(135deg, #2f2f2f, #87ceeb); /* dark grey to sky blue */
+  background-size: 400% 400%;
+  animation: backgroundShift 2s infinite alternate; /* 2-second transition */
+  transition: background 2s ease-in-out;
+}
+
+/* Background Animation */
+@keyframes backgroundShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 50% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* Navigation Bar */
+nav {
+  background: rgba(47, 47, 47, 0.85); /* slightly transparent dark grey */
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #87ceeb;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+nav ul li a.active, nav ul li a:hover {
+  background: #87ceeb;
+  color: #2f2f2f;
+  transition: 0.3s;
+}
+
+/* Section Styling */
+section {
+  margin: 40px auto;
+  width: 80%;
+  background: rgba(47, 47, 47, 0.8); /* dark grey background for sections */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #87ceeb;
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5rem;
+  color: #87ceeb;
+  text-align: center;
+}
+
+h2 {
+  color: #87ceeb;
+  border-bottom: 2px solid #87ceeb;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color: #87ceeb;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #87ceeb;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Lists */
+ul {
+  list-style-type: square;
+  line-height: 1.8;
+}
+
+/* Cards */
+.card {
+  background: rgba(47, 47, 47, 0.6);
+  border-left: 4px solid #87ceeb;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #87ceeb;
+}
+
+/* Profile Image */
+.profile-pic {
+  display: block;
+  margin: 20px auto;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 3px solid #87ceeb;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(47, 47, 47, 0.85);
+  color: #87ceeb;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Veena R</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      background: url('images/skills-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Animated gradient overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(47,47,47,0.7), rgba(135,206,235,0.3), rgba(47,47,47,0.7));
+      background-size: 600% 600%;
+      animation: gradientShift 12s ease infinite;
+      z-index: -1;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 10px 0;
+      margin: 0;
+      background: rgba(0,0,0,0.6);
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #87ceeb;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #87ceeb;
+      color: #2f2f2f;
+    }
+
+    section {
+      width: 90%;
+      margin: 50px auto;
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    h2 {
+      color: #87ceeb;
+      margin-bottom: 40px;
+    }
+
+    .skill-category {
+      margin-bottom: 50px;
+    }
+
+    .skill-category h3 {
+      color: #87ceeb;
+      margin-bottom: 20px;
+    }
+
+    .skill {
+      text-align: left;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+
+    .skill-name {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .progress-bar {
+      width: 100%;
+      background: rgba(255,255,255,0.2);
+      border-radius: 25px;
+      overflow: hidden;
+      height: 25px;
+    }
+
+    .progress {
+      height: 100%;
+      width: 0%;
+      background: #87ceeb;
+      border-radius: 25px;
+      transition: width 1s ease;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 10px;
+      font-weight: bold;
+      color: #2f2f2f;
+    }
+
+    .skill:hover .progress {
+      width: var(--progress);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #87ceeb;
+      margin-top: 30px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a class="active" href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>Skills</h2>
+
+    <!-- Programming -->
+    <div class="skill-category">
+      <h3>Programming</h3>
+      <div class="skill" style="--progress:70%;">
+        <div class="skill-name">Verilog</div>
+        <div class="progress">70%</div>
+      </div>
+      <div class="skill" style="--progress:50%;">
+        <div class="skill-name">C (Basics)</div>
+        <div class="progress">50%</div>
+      </div>
+    </div>
+
+    <!-- Domain Knowledge -->
+    <div class="skill-category">
+      <h3>Domain Knowledge</h3>
+      <div class="skill" style="--progress:80%;">
+        <div class="skill-name">Digital Electronics</div>
+        <div class="progress">80%</div>
+      </div>
+      <div class="skill" style="--progress:75%;">
+        <div class="skill-name">VLSI Design</div>
+        <div class="progress">75%</div>
+      </div>
+    </div>
+
+    <!-- Tools -->
+    <div class="skill-category">
+      <h3>Tools</h3>
+      <div class="skill" style="--progress:85%;">
+        <div class="skill-name">Vivado</div>
+        <div class="progress">85%</div>
+      </div>
+      <div class="skill" style="--progress:80%;">
+        <div class="skill-name">Quartus Prime</div>
+        <div class="progress">80%</div>
+      </div>
+      <div class="skill" style="--progress:70%;">
+        <div class="skill-name">ModelSim</div>
+        <div class="progress">70%</div>
+      </div>
+      <div class="skill" style="--progress:65%;">
+        <div class="skill-name">EDA Playground</div>
+        <div class="progress">65%</div>
+      </div>
+      <div class="skill" style="--progress:60%;">
+        <div class="skill-name">Multisim</div>
+        <div class="progress">60%</div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Veena R</p>
+  </footer>
+
+  <script>
+    // Animate progress bars on hover
+    const skills = document.querySelectorAll('.skill');
+    skills.forEach(skill => {
+      skill.addEventListener('mouseenter', () => {
+        const progress = skill.querySelector('.progress');
+        progress.style.width = progress.parentElement.style.getPropertyValue('--progress');
+      });
+      skill.addEventListener('mouseleave', () => {
+        const progress = skill.querySelector('.progress');
+        progress.style.width = '0%';
+      });
+    });
+  </script>
+
+</body>
+</html>

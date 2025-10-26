@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veena R | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      background: url('images/home-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Dark overlay with subtle animation */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(47,47,47,0.7), rgba(135,206,235,0.3), rgba(47,47,47,0.7));
+      background-size: 600% 600%;
+      animation: gradientShift 12s ease infinite;
+      z-index: -1;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 10px 0;
+      margin: 0;
+      background: rgba(0,0,0,0.6);
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #87ceeb;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background: #87ceeb;
+      color: #2f2f2f;
+    }
+
+    .profile-container {
+      margin-top: 80px;
+      text-align: center;
+      z-index: 1;
+      position: relative;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 4px solid #87ceeb;
+      object-fit: cover;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #87ceeb;
+    }
+
+    h1 {
+      margin: 20px 0 10px 0;
+      color: #87ceeb;
+    }
+
+    p {
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.5;
+      color: #ddd;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 15px;
+      color: #87ceeb;
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a class="active" href="index.html">Home</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="workshops.html">Workshops</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Profile Section -->
+  <div class="profile-container">
+    <img src="images/profile.jpg" alt="Veena R" class="profile-img">
+    <h1>Veena R</h1>
+    <p>
+      I am an aspiring VLSI Design Engineer with a strong foundation in digital electronics and Verilog programming. 
+      Currently pursuing my Bachelor's degree with hands-on experience in designing RTL modules and optimizing data processing systems.
+    </p>
+  </div>
+
+  <footer>
+    <p>© 2025 Veena R</p>
+  </footer>
+
+</body>
+</html>
